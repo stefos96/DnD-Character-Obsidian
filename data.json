@@ -1,0 +1,19 @@
+{
+  "themePreset": "transparent",
+  "bgTop": "#2b241d",
+  "bgBottom": "#1c1712",
+  "surface": "#2b241d",
+  "pillBg": "#1c1712",
+  "accentPrimary": "#feda86",
+  "accentSecondary": "#ead486",
+  "textPrimary": "#f8f1e5",
+  "textBody": "#efe4d2",
+  "textMuted": "#d1c1a8",
+  "textSubtle": "#b8a68a",
+  "textPill": "#f8f1e5",
+  "bgOpacity": 0.15,
+  "surfaceOpacity": 1,
+  "blurPx": 0,
+  "borderWidth": 1,
+  "showShadow": false
+}
