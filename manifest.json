@@ -1,6 +1,6 @@
 {
-  "id": "dnd-character-sheet",
-  "name": "DnD Character Sheet",
+  "id": "dnd-character-stats",
+  "name": "DnD character Stats",
   "version": "1.0.0",
   "minAppVersion": "1.0.0",
   "description": "Renders a D&D-styled character stat block from a dnd-sheet code block.",
